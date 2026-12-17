@@ -1,4 +1,4 @@
-# Deucarian Session
+# KernKit Session
 
 ## Typed definition workflow
 
@@ -60,7 +60,7 @@ Requires Unity 2021.3 or newer.
 
 This package uses `com.deucarian.logging`.
 
-Deucarian Session diagnostics use stable package categories: `Session`, `Session.Authentication`, `Session.Storage`, and `Session.Samples`. Configure Deucarian Logging filters by category and level to isolate authentication, persistence, or sample output. Entries flow through the shared ring buffer for recent-diagnostic inspection and remain compatible with future telemetry sinks.
+KernKit Session diagnostics use stable package categories: `Session`, `Session.Authentication`, `Session.Storage`, and `Session.Samples`. Configure KernKit Logging filters by category and level to isolate authentication, persistence, or sample output. Entries flow through the shared ring buffer for recent-diagnostic inspection and remain compatible with future telemetry sinks.
 
 ## 60-second quick start
 
@@ -226,7 +226,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
