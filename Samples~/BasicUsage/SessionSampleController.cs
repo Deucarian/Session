@@ -46,7 +46,7 @@ namespace Deucarian.Session.Samples
             EnsureStyles();
 
             GUILayout.BeginArea(new Rect(20f, 20f, 620f, 360f), boxStyle);
-            GUILayout.Label("Deucarian Session Basic Usage", titleStyle);
+            GUILayout.Label("KernKit Session Basic Usage", titleStyle);
             GUILayout.Space(8f);
 
             bool previousGuiEnabled = GUI.enabled;
