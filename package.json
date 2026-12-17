@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.session",
   "version": "1.1.0",
-  "displayName": "Deucarian Session",
+  "displayName": "KernKit Session",
   "description": "A standalone Unity package for storing, restoring, refreshing, and observing authenticated session state.",
   "unity": "2021.3",
   "author": {
