@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.session",
-  "displayName": "Deucarian Session",
+  "displayName": "KernKit Session",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [
     "session"
